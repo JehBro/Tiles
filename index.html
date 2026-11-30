@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tiles</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <main>
+    <canvas id="tiles" role="img" aria-label="Tile picture"></canvas>
+  </main>
+
+  <dialog id="game-dialog" aria-label="Tic-tac-toe">
+    <button type="button" class="dialog-close" aria-label="Close">&times;</button>
+
+    <section class="view view-game">
+      <p class="status" aria-live="polite"></p>
+      <div class="board"></div>
+    </section>
+
+    <section class="view view-picker" hidden>
+      <h2>Pick a new color</h2>
+      <div class="swatches" role="radiogroup" aria-label="Colors"></div>
+      <button type="button" class="confirm" disabled>Confirm</button>
+    </section>
+  </dialog>
+</body>
+</html>
