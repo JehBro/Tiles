@@ -115,7 +115,8 @@ dialog[open] {
 
 .board {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(3, minmax(0, 1fr));
   gap: 6px;
   aspect-ratio: 1;
   padding: 6px;
@@ -124,6 +125,13 @@ dialog[open] {
 }
 
 .cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
   border: none;
   border-radius: 8px;
   background: var(--light-grey);
